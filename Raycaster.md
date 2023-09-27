@@ -1,6 +1,8 @@
-Raycaster is a block that can cast rays from itself.
+### Raycaster is a block that can cast rays from itself.
 
-### **raycast(max_distance, use_fisheye, var1, var2, var3)**
+Raycaster can detect both blocks and entities. For blocks it detects its hitbox, and for entities it detects its bounding box. If Valkyrien Skies is installed, it can also detect blocks on VS ships, and cast rays from VS ships. Raycaster has peripheral name "raycaster"
+
+#### **raycast(max_distance, use_fisheye, var1, var2, var3)**
 * max_distance - maximum distance a ray can travel.
 * use_fisheye - whenever or not use fisheye mode. If false, it will use vector rotation instead.
 
@@ -9,7 +11,37 @@ Raycaster is a block that can cast rays from itself.
 * var2 - is for yaw.
 * var3 - is unused, and can be set to nil
 
+Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config(WIP)) and are in radians.
+
 **If use_fisheye is false, then**
-* var1 - is for Y
-* var2 - is for X
-* var3 - is for planar distance.
+* var1 - is for Y.
+* var2 - is for X.
+* var3 - is for planar distance. Controls FOV of a camera.
+
+X and Y are unbounded and can be set to any value, but planar distance should be at least 0.01 (i recommend 1). <1 -> closer, >1 - farther out.
+
+#### **addStickers(state)**
+* state - if true, will change texture of the raycaster to the one with stickers on it's sides. If false, to the one without stickers.
+
+### **Raycaster Responses**
+Raycaster can return several responses depending on what it hit, all of which are tables containing some data.
+
+**If block was hit**
+* "is_block" - the boolean "true"
+* "abs_pos" - absolute position of a block that it hit
+* "distance" - euclidean distance to a collision point with the block
+* "block_type" - a string containing type of a block it hit
+
+**If entity was hit**
+* "is_entity" - the boolean "true"
+* "abs_pos" - absolute position of hit entity
+* "distance" - euclidean distance to the collision point with the entity
+* "descriptionId" - a string containing type of hit entity
+
+**If block on VS ship was hit** - The same as when normal block is hit, but with
+* "ship_id" - id of a ship
+
+**If nothing was hit**
+* "is_block" - the boolean "true"
+* "distance" - max_distance given to function, or max_distance set by config, whichever is less.
+* "block_type" - a string containing "block.minecraft.air"
