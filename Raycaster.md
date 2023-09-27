@@ -45,3 +45,6 @@ Raycaster can return several responses depending on what it hit, all of which ar
 * "is_block" - the boolean "true"
 * "distance" - max_distance given to function, or max_distance set by config, whichever is less.
 * "block_type" - a string containing "block.minecraft.air"
+
+**If an error happened** - This should never happen, but if it did, then:
+* "error" - a string with an error.
