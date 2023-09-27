@@ -16,7 +16,7 @@ Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config(WIP)) a
 **If use_fisheye is false, then**
 * var1 - is for Y.
 * var2 - is for X.
-* var3 - is for planar distance. Controls FOV of a camera.
+* var3 - is for planar distance. Controls FOV of a raycaster.
 
 X and Y are unbounded and can be set to any value, but planar distance should be at least 0.01 (i recommend 1). <1 -> closer, >1 - farther out.
 
