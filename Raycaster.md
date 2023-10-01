@@ -2,21 +2,21 @@
 
 Raycaster can detect both blocks and entities. For blocks it detects its hitbox, and for entities it detects its bounding box. If Valkyrien Skies is installed, it can also detect blocks on VS ships, and cast rays from VS ships. Raycaster has peripheral name "raycaster"
 
-#### **raycast(max_distance, use_fisheye, var1, var2, var3)**
+#### **raycast(max_distance, euler_mode, var1, var2, var3)**
 * max_distance - maximum distance a ray can travel.
-* use_fisheye - whenever or not to use fisheye mode. If false, it will use vector rotation instead.
+* use_fisheye (D false) - whenever or not to use fisheye mode. If false, it will use vector rotation instead.
 
-**If use_fisheye is true, then**
-* var1 - is for pitch.
-* var2 - is for yaw.
+**If euler_mode is true, then**
+* var1 (D 0) - is for pitch.
+* var2 (D 0) - is for yaw.
 * var3 - is unused, and can be set to nil
 
 Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config(WIP)) and are in radians.
 
-**If use_fisheye is false, then**
-* var1 - is for Y.
-* var2 - is for X.
-* var3 - is for planar distance. Controls FOV of a raycaster.
+**If euler_mode is false, then**
+* var1 (D 0) - is for Y.
+* var2 (D 0) - is for X.
+* var3 (D 1) - is for planar distance. Controls FOV of a raycaster.
 
 X and Y are unbounded and can be set to any value, but planar distance should be at least 0.01 (i recommend 1). <1 -> closer, >1 - farther out.
 
