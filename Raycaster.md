@@ -4,7 +4,7 @@ Raycaster can detect both blocks and entities. For blocks it detects its hitbox,
 
 #### **raycast(max_distance, euler_mode, var1, var2, var3)**
 * max_distance - maximum distance a ray can travel.
-* use_fisheye (D false) - whenever or not to use fisheye mode. If false, it will use vector rotation instead.
+* euler_mode (D false) - whenever or not to use euler mode. If false, it will use vector rotation instead.
 
 **If euler_mode is true, then**
 * var1 (D 0) - is for pitch.
