@@ -14,8 +14,8 @@ Basically all of the functions are from [there](https://gist.github.com/SuperSpa
 * initial_speed - total initial speed of a projectile
 * length - length of the cannon barrel
 * distance - horizontal distance between target and cannon as sqrt(Dx\*Dx + Dz\*Dz)
-* cannon - position of a cannon. Should be a list of {x, y, z}
-* target - position of a target. Should be a list of {x, y, z}
+* cannon - position of a cannon. Should be a table like `{x, y, z}`
+* target - position of a target. Should be a table like `{x, y, z}`
 * gravity (D 0.05) - subs from the velocity this number every tick
 * drag (D 0.99) - multiplies velocity by this number every tick
 * max_steps (D 1000000) - maximum amount of steps function can simulate projectile
