@@ -13,7 +13,7 @@ Basically all of the functions are from [there](https://gist.github.com/SuperSpa
 * pitch_to_try - in degrees
 * initial_speed - total initial speed of a projectile
 * length - length of the cannon barrel
-* distance - horizontal distance between target and cannon as sqrt(Dx*Dx + Dz*Dz)
+* distance - horizontal distance between target and cannon as sqrt(Dx\*Dx + Dz\*Dz)
 * cannon - position of a cannon. Should be a list of {x, y, z}
 * target - position of a target. Should be a list of {x, y, z}
 * gravity (D 0.05) - subs from the velocity this number every tick
