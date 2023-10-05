@@ -18,7 +18,7 @@ Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config(WIP)) a
 * var2 (D 0) - is for X.
 * var3 (D 1) - is for planar distance. Controls FOV of a raycaster.
 
-X and Y are unbounded and can be set to any value, but planar distance should be at least 0.01 (i recommend 1). <1 -> closer, >1 - farther out.
+X and Y are unbounded and can be set to any value, but planar distance should be at least 0.01 (i recommend 1). <1 - closer, >1 - farther out.
 
 #### **addStickers(state)**
 * state - if true, will change texture of the raycaster to the one with stickers on it's sides. If false, to the one without stickers.
