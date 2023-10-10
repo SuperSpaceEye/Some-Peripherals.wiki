@@ -1,4 +1,5 @@
 ### Raycaster is a block that can cast rays from itself.
+Peripheral name - "raycaster"
 
 Raycaster can detect both blocks and entities. For blocks it detects its hitbox, and for entities it detects its bounding box. If Valkyrien Skies is installed, it can also detect blocks on VS ships, and cast rays from VS ships. Raycaster has peripheral name "raycaster"
 
@@ -11,7 +12,7 @@ Raycaster can detect both blocks and entities. For blocks it detects its hitbox,
 * var2 (D 0) - is for yaw.
 * var3 - is unused, and can be set to nil
 
-Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config(WIP)) and are in radians.
+Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config) and are in radians.
 
 **If euler_mode is false, then**
 * var1 (D 0) - is for Y.
@@ -22,6 +23,9 @@ X and Y are unbounded and can be set to any value, but planar distance should be
 
 #### **addStickers(state)**
 * state - if true, will change texture of the raycaster to the one with stickers on it's sides. If false, to the one without stickers.
+
+#### **getConfigInfo()**
+Returns a table of Pair<String, value> from raycaster server config.
 
 ### **Raycaster Responses**
 Raycaster can return several responses depending on what it hit, all of which are tables containing some data.
