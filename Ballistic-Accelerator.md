@@ -1,4 +1,6 @@
 ### Ballistic Accelerator is a block that provides various ballistic functions in a peripheral.
+Peripheral name - "ballistic_accelerator"
+
 Basically all of the functions are from [there](https://gist.github.com/SuperSpaceEye/c33443213605d1bf35f81737c9058dc2), but executed on JVM and exposed in a peripheral
 
 #### timeInAir(y_projectile_in_air, y_target_pos, projectile_y_velocity, gravity, drag, max_steps)
