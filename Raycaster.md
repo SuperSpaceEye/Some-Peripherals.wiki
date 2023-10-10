@@ -32,18 +32,22 @@ Raycaster can return several responses depending on what it hit, all of which ar
 
 **If block was hit**
 * "is_block" - the boolean "true"
+* "hit_pos" - position in world where ray intersects with block hitbox.
 * "abs_pos" - absolute position of a block that it hit
 * "distance" - euclidean distance to a collision point with the block
 * "block_type" - a string containing type of a block it hit
 
 **If entity was hit**
 * "is_entity" - the boolean "true"
+* "hit_pos" - position in world where ray intersects with entity hitbox.
 * "abs_pos" - absolute position of hit entity
 * "distance" - euclidean distance to the collision point with the entity
 * "descriptionId" - a string containing type of hit entity
 
 **If block on VS ship was hit** - The same as when normal block is hit, but with
 * "ship_id" - id of a ship
+* "hit_pos" - position in world where ray intersects with projection of shipyard block 
+* "hit_box_ship" - position in world where ray actually intersects with block.
 
 **If nothing was hit**
 * "is_block" - the boolean "true"
