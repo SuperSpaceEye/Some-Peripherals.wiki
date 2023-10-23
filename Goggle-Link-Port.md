@@ -20,6 +20,9 @@ Returns a table of {uuid: {functions and type}}, with functions depending on the
 If the goggles are of the "Status Goggles" type, then the returning table will have:
 #### getInfo(immediately_execute)
 A function that will return various data about the wearer. Can return an error if connection was terminated. Look [here](https://github.com/SuperSpaceEye/Some-Peripherals/blob/1.18.2/common/src/main/kotlin/net/spaceeye/someperipherals/LinkPortUtils/entityToMap.kt) for all the data that will be returned.
+It automatically yields until it gets the data or gets an error.
+
+* immediately_execute (D True) - if true, will immediately execute function. If false will return a table of: {"begin": function, "terminate": function}. 
 
 ### Range Goggles
 Has all the functions of the "Status Goggles", but with additional:
