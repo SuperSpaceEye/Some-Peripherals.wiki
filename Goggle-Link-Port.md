@@ -26,11 +26,10 @@ It automatically yields until it gets the data or gets an error.
 
 ### Range Goggles
 Has all the functions of the "Status Goggles", but with additional:
-### raycast(timeout, distance, {var1, var2, var3}, euler_mode, do_cache)
+### raycast(distance, {var1, var2, var3}, euler_mode, do_cache)
 Will raycast from the wearers head with central direction being their look angle.
-* timeout - time in ms before port will return timeout error.
 
-Other parameters work the same as in raycaster.
+Parameters work the same as in raycaster.
 
 ### queueRaycasts(distance, batch, euler_mode, do_cache)
 Because "Range Goggles" only update on every inventory tick, for mass raycasting you need to use this function. It will return results in the order of the batch.
