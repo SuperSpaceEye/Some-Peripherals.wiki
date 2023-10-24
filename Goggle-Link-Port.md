@@ -32,10 +32,9 @@ Will raycast from the wearers head with central direction being their look angle
 
 Other parameters work the same as in raycaster.
 
-### queueRaycasts(timeout, distance, batch, euler_mode, do_cache)
+### queueRaycasts(distance, batch, euler_mode, do_cache)
 Because "Range Goggles" only update on every inventory tick, for mass raycasting you need to use this function. It will return results in the order of the batch.
 
-* timeout - doesn't do anything, i just forgot to remove it, lol.
 * batch - a list of tables {var1, var2, var3}. All values should be defined, even if in euler_mode var3 is unused.
 
 Other parameters work the same as in raycaster.
