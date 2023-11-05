@@ -7,3 +7,5 @@ Peripherals:
 * **[Goggle Link Port](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Goggle-Link-Port)**
 
 * **[Ballistic Accelerator](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Ballistic-Accelerator)**
+
+* **[Radar](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Radar)**
