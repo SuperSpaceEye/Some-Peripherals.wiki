@@ -7,14 +7,15 @@ For blocks it detects its hitbox, and for entities it detects its bounding box.
 
 If Valkyrien Skies is installed, it can also detect blocks on VS ships, and cast rays from VS ships. 
 
-Function "raycast" will automatically yield if it doesn't get the result in max_raycast_time_ms (D 100) until it gets the result.
+Function internally yields if raycasting takes > max_raycast_time_ms (D 100), but if it takes less time, then it directly returns result without yielding.
 
-#### **raycast(max_distance, {var1, var2, var3}, euler_mode, immediate_execution, do_cache)**
+#### **raycast(max_distance, {var1, var2, var3}, euler_mode, immediate_execution, do_cache, check_for_blocks_in_world)**
 * max_distance - maximum distance a ray can travel.
 * {var1, var2, var3} (D {0, 0, 1}) - a table of var1, var2, var3. Should either be nil (then the default values will be used), have two values (then the last default value will be used instead), or have all three values.
 * euler_mode (D false) - whenever or not to use euler mode. If false, it will use vector rotation instead.
 * immediate_execution (D true) - If true, will start executing immediately and return the result. If false, read below.
 * do_cache (D false) - cache blockstates as ray traverses the world. If another ray passes the same block, it will use the cached one instead. Cache is being periodically cleaned (every 20 ticks, configurable).
+* check_for_block_in_world (D true) - If false, it will not check for blocks in world, and will only check for entities and VS ships. Option can be disabled in config.
 
 **If euler_mode is true, then**
 * var1 (D 0) - is for pitch.
@@ -43,6 +44,9 @@ The function will return a table of functions.
 
 #### **getConfigInfo()**
 Returns a table of Pair<String, value> from raycaster server config.
+
+### **getFacingDirection()**
+Returns facing direction of a raycaster.
 
 ### **Raycaster Responses**
 Raycaster can return several responses depending on what it hit, all of which are tables containing some data.
