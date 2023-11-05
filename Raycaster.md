@@ -29,7 +29,7 @@ Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config) and ar
 * var2 (D 0) - is for X.
 * var3 (D 1) - is for planar distance. Controls FOV of a raycaster.
 
-X and Y are unbounded and can be set to any value, but planar distance should be at least 0.01. The bigger the planar distance the bigger the FOV is.
+X and Y are unbounded and can be set to any value, but planar distance should be bigger than 0. The bigger the planar distance the bigger the FOV is.
 
 The ray is centered around 0,0, with positive var1 being up, negative being down, positive var2 being right, negative being left.
 
