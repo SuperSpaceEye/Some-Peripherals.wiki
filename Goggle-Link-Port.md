@@ -7,7 +7,7 @@ Port can have any amount of goggles linked to it but goggles can only be linked 
 
 Goggles only work when they are being worn by an entity (player or some other entity like a zombie or smth.) and said entity is in the same dimension of the port.
 
-Goggles update on every inventory tick.
+Goggles update and process requests on every inventory tick.
 
 Right now there are two types of goggles:
 * Status Goggles - can give various status parameters of the wearer (pos, eye height, look angle, health, etc.)
@@ -15,6 +15,9 @@ Right now there are two types of goggles:
 
 #### getConnected()
 Returns a table of {uuid: {functions and type}}, with functions depending on the type of the goggles. The type is always present
+
+#### terminateAll()
+If glasses had some request already (like a batch raycast) it will terminate it, otherwise do nothing.
 
 ### Status Goggles
 If the goggles are of the "Status Goggles" type, then the returning table will have:
@@ -31,7 +34,7 @@ Will raycast from the wearers head with central direction being their look angle
 
 Parameters work the same as in raycaster.
 
-### queueRaycasts(distance, batch, euler_mode, do_cache)
+### queueRaycasts(distance, batch, euler_mode, do_cache, check_for_blocks_in_world)
 Because "Range Goggles" only update on every inventory tick, for mass raycasting you need to use this function. It will return results in the order of the batch.
 
 * batch - a list of tables {var1, var2, var3}. All values should be defined, even if in euler_mode var3 is unused.
@@ -45,4 +48,4 @@ Will return a table of
 * "results" - results in the order of the batch. Results will be partial if it's not done.
 
 ### getConfigInfo()
-returns a table of Pair<String, value> from raycaster server config + other stuff.
+returns a table of {string=value} from raycaster server config + other stuff.
