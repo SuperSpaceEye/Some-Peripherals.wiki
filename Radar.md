@@ -3,6 +3,8 @@ Peripheral name - "radar"
 
 If radar is on the VS ship, then it will scan from "world" position instead.
 
+If radar is on the VS ship, the first ship item will be of the ship the radar is on.
+
 #### **scan(radius)**
 * radius - radius of the scan
 
