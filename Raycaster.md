@@ -45,7 +45,7 @@ The function will return a table of functions.
 #### **getConfigInfo()**
 Returns a table of Pair<String, value> from raycaster server config.
 
-### **getFacingDirection()**
+#### **getFacingDirection()**
 Returns facing direction of a raycaster.
 
 ### **Raycaster Responses**
