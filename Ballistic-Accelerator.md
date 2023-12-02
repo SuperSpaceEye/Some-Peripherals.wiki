@@ -25,6 +25,7 @@ Basically all of the functions are from [there](https://gist.github.com/SuperSpa
 #### calculatePitch(cannon, target, initial_speed, length, amin, amax, gravity, drag, max_delta_t_error, max_steps, num_iterations, num_elements, check_impossible)
 * cannon - position of a cannon. Should be a table like `{x, y, z}`
 * target - position of a target. Should be a table like `{x, y, z}`
+* initial_speed - blocks/t
 * length - length of the cannon barrel
 * amin (D -30) - minimal pitch that the function will try
 * amax (D 60) - maximum pitch that the function will try
