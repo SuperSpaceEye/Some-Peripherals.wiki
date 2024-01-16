@@ -8,6 +8,10 @@ Welcome to the Some-Peripherals wiki!
 
 * **[Radar](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Radar)**
 
+* **[World Scanner](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/World-Scanner)**
+
+* **[Digitizer](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Digitizer)**
+
 * **[Ballistic Accelerator](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Ballistic-Accelerator)**
 
 ### [Example Programs](https://github.com/SuperSpaceEye/Some-Peripherals/tree/1.18.2/example%20programs)
