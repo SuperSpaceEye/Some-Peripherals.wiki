@@ -7,7 +7,7 @@ For blocks it detects its hitbox, and for entities it detects its bounding box.
 
 If Valkyrien Skies is installed, it can also detect blocks on VS ships, and cast rays from VS ships. 
 
-Function internally yields if raycasting takes > max_raycast_time_ms (D 100), but if it takes less time, then it directly returns result without yielding.
+Function internally yields as many times as needed by queuing "raycaster_raycast_event" event if raycasting takes more than max_raycast_time_ms, but if it takes less time, then it directly returns result without yielding once.
 
 #### **raycast(max_distance, {var1, var2, var3}, euler_mode, immediate_execution, do_cache, check_for_blocks_in_world)**
 * max_distance - maximum distance a ray can travel.
@@ -21,7 +21,7 @@ Function internally yields if raycasting takes > max_raycast_time_ms (D 100), bu
 * var2 (D 0) - is for yaw.
 * var3 - is unused, and can be set to nil
 
-Pitch and yaw are bounded between -pi/2 and pi/2 (configurable in config) and are in radians.
+Pitch and yaw are bounded between -pi/2 and pi/2 and are in radians.
 
 **If euler_mode is false, then**
 * var1 (D 0) - is for Y.
