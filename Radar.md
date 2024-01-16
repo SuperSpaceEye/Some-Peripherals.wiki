@@ -16,7 +16,7 @@ It will return a list of entity data, and then ship data. If it's an entity, ite
 Will only scan for players in radius. More efficient than scanning for entities.
 
 #### **scanForEntities(radius)**
-If scan takes more than a 1000ms (configurable), it will terminate scan.
+If scan takes more than a 100ms (configurable), it will terminate scan.
 
 #### **scanForShips(radius)***
 Scans for VS ships if VS is installed
