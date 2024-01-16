@@ -14,7 +14,6 @@ Function internally yields if raycasting takes > max_raycast_time_ms (D 100), bu
 * {var1, var2, var3} (D {0, 0, 1}) - a table of var1, var2, var3. Should either be nil (then the default values will be used), have two values (then the last default value will be used instead), or have all three values.
 * euler_mode (D false) - whenever or not to use euler mode. If false, it will use vector rotation instead.
 * immediate_execution (D true) - If true, will start executing immediately and return the result. If false, read below.
-* do_cache (D false) - cache blockstates as ray traverses the world. If another ray passes the same block, it will use the cached one instead. Cache is being periodically cleaned (every 20 ticks, configurable).
 * check_for_block_in_world (D true) - If false, it will not check for blocks in world, and will only check for entities and VS ships. Option can be disabled in config.
 
 **If euler_mode is true, then**
@@ -57,12 +56,15 @@ Raycaster can return several responses depending on what it hit, all of which ar
 * "abs_pos" - absolute position of a block that it hit
 * "distance" - euclidean distance to a collision point with the block
 * "block_type" - a string containing type of a block it hit
+* "rel_hit_pos" - hit_pos-ray_origin
 
 **If entity was hit**
 * "is_entity" - the boolean "true"
 * "hit_pos" - position in world where ray intersects with entity hitbox.
 * "abs_pos" - absolute position of hit entity
 * "distance" - euclidean distance to the collision point with the entity
+* "id" - entity id
+* "rel_hit_pos" - hit_pos-ray_origin
 * "descriptionId" - a string containing type of hit entity
 
 **If block on VS ship was hit** - The same as when normal block is hit, but with
