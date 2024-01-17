@@ -1,5 +1,7 @@
 Welcome to the Some-Peripherals wiki!
 
+If argument has (D {value}) this means that default value of an argument is {value}
+
 ### Peripherals:
 
 * **[Raycaster](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Raycaster)**
