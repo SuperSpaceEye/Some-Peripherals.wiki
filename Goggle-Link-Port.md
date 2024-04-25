@@ -22,7 +22,7 @@ If glasses had some request already (like a batch raycast) it will terminate it,
 ### Status Goggles
 If the goggles are of the "Status Goggles" type, then the returning table will have:
 #### getInfo(immediately_execute)
-A function that will return various data about the wearer. Can return an error if connection was terminated. Look [here](https://github.com/SuperSpaceEye/Some-Peripherals/blob/1.18.2/common/src/main/kotlin/net/spaceeye/someperipherals/LinkPortUtils/entityToMap.kt) for all the data that will be returned.
+A function that will return various data about the wearer. Can return an error if connection was terminated. Look [here](https://github.com/SuperSpaceEye/Some-Peripherals/blob/1.18.2/common/src/main/kotlin/net/spaceeye/someperipherals/stuff/utils/entityToMap.kt) for all the data that will be returned.
 It automatically yields until it gets the data or gets an error.
 
 * immediately_execute (D True) - if true, will immediately execute function. If false will return a table of: {"begin": function, "terminate": function}. 
