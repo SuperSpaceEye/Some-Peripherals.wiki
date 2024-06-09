@@ -14,6 +14,4 @@ If argument has (D {value}) this means that default value of an argument is {val
 
 * **[Digitizer](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Digitizer)**
 
-* **[Ballistic Accelerator](https://github.com/SuperSpaceEye/Some-Peripherals/wiki/Ballistic-Accelerator)**
-
 ### [Example Programs](https://github.com/SuperSpaceEye/Some-Peripherals/tree/1.18.2/example%20programs)
