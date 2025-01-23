@@ -9,7 +9,7 @@ If Valkyrien Skies is installed, it can also detect blocks on VS ships, and cast
 
 Function internally yields as many times as needed by queuing "raycaster_raycast_event" event if raycasting takes more than max_raycast_time_ms, but if it takes less time, then it directly returns result without yielding once.
 
-#### **raycast(max_distance, {var1, var2, var3}, euler_mode, immediate_execution, do_cache, check_for_blocks_in_world)**
+#### **raycast(max_distance, {var1, var2, var3}, euler_mode, immediate_execution, check_for_blocks_in_world)**
 * max_distance - maximum distance a ray can travel.
 * {var1, var2, var3} (D {0, 0, 1}) - a table of var1, var2, var3. Should either be nil (then the default values will be used), have two values (then the last default value will be used instead), or have all three values.
 * euler_mode (D false) - whenever or not to use euler mode. If false, it will use vector rotation instead.
